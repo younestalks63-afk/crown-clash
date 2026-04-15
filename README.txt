@@ -8,6 +8,3 @@ This package includes:
 - A behind-the-scenes video script
 - A submission checklist
 - A GitHub README
-
-Important:
-I prepared the files, but GitHub publishing, Itch.io publishing, and Brightspace submission still require your own accounts.
