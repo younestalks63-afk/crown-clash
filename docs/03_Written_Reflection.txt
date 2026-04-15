@@ -1,0 +1,9 @@
+Written Reflection: Crown Clash
+
+For this project, I created Crown Clash, a digital strategy board game inspired by checkers. My main goal was to build a playable prototype that focused on strong core mechanics instead of final art or presentation. I wanted the game to be easy to understand, but still interesting enough to show planning and decision making. That goal guided the whole process.
+
+The strongest part of the project is the gameplay foundation. I built movement rules, capture rules, forced jumps, chain captures, king promotion, turn changes, and win conditions. I also added a unique feature called crown tiles. These spaces give a player one bonus move after landing on them with a regular move. This small change made the game feel more original and more strategic than a standard checkers copy.
+
+One challenge was keeping the project manageable. It was tempting to add more features, but I had to stay focused on building something playable and clear. I learned that a proof of concept does not need every possible feature. It needs a solid system that works. Testing the game helped me see where rules needed to stay simple.
+
+If I continued this project, I would add menus, sound effects, animations, and maybe a single-player mode. I would also improve the visual design and balancing. Overall, this project helped me practice planning, scope control, iteration, and gameplay design in a focused way.

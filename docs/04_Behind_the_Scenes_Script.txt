@@ -1,0 +1,13 @@
+Behind-the-Scenes Video Script: Crown Clash
+
+Hello, my name is [Your Name], and this is my final project, Crown Clash.
+
+Crown Clash is a digital strategy board game inspired by checkers. I chose this idea because I wanted to make something clear, playable, and family friendly. I also wanted a project that matched the course goals and gave me room to show original design choices.
+
+The game uses familiar checkers rules like diagonal movement, captures, chain jumps, and king promotion. The main original mechanic is the use of crown tiles. These are special spaces on the board. If a player lands on one after a regular move, that piece gets one immediate bonus move. I added this feature to make positioning more important and to give the game a unique identity.
+
+My process started with planning the rules and thinking about scope. After that, I built the board, turn system, piece movement, and capture logic. Then I added king promotion, win detection, and the crown tile mechanic. I tested the game several times to make sure the rules were working correctly.
+
+The biggest thing I learned from this project was the importance of focusing on core mechanics first. Instead of trying to add too many extra features, I concentrated on making the main system work well. If I continued the project, I would improve the art, add sound, and possibly create a single-player mode.
+
+Thank you for watching.

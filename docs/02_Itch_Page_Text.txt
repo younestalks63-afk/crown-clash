@@ -1,0 +1,28 @@
+Crown Clash
+
+Short description:
+A checkers-inspired strategy game prototype with bonus-move crown tiles.
+
+Full page description:
+Crown Clash is a digital board game prototype created for a game design class project. The game is inspired by classic checkers, but it adds a simple original twist. Four gold crown tiles on the board can give a piece one immediate bonus move after a regular move. This changes player strategy and makes positioning more important.
+
+Core features:
+- Two-player local gameplay
+- Diagonal movement
+- Forced captures
+- Chain jumps
+- King promotion
+- Win detection
+- Bonus-move crown tiles
+- Restart button
+
+How to play:
+- Red moves first.
+- Click a piece, then click a highlighted square.
+- If a capture is available, you must take it.
+- Reach the opposite side to make a king.
+- Land on a gold crown tile after a regular move to earn one bonus move.
+- Win by taking all enemy pieces or blocking the other player from making a legal move.
+
+Prototype note:
+This build is a proof of concept focused on gameplay systems. Final art, sound, and extra polish are not included yet.

@@ -1,0 +1,7 @@
+Project Pitch: Crown Clash
+
+For my final project, I want to create a digital strategy board game called Crown Clash. The game is inspired by checkers, but it includes one original mechanic that changes player decisions. I chose this idea because it is easy to understand, fits the class requirements, and gives me a realistic path toward building a strong proof of concept. I also want to make something family friendly and appropriate for an “E for Everyone” audience.
+
+In Crown Clash, two players compete on an 8x8 board. They move diagonally, capture opponents by jumping over them, and try to remove all enemy pieces or leave the other side with no legal moves. A piece becomes a king when it reaches the opposite side of the board. The main twist is that four special crown tiles are placed on the board. If a player lands on one of these tiles after a regular move, that piece earns one immediate bonus move. This rule adds more strategy than traditional checkers because board position matters more.
+
+My process will begin with the board layout, turn system, and movement rules. After that, I will build capture mechanics, king promotion, bonus crown tiles, and win conditions. I will test the game often so I can fix problems and improve the balance. My main goal is to create a playable prototype that clearly shows the core mechanics, my design thinking, and steady progress toward the final project.

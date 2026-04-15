@@ -1,0 +1,12 @@
+Brightspace Submission Template
+
+Project Title: Crown Clash
+
+GitHub Repository Link:
+[Paste your GitHub repository link here]
+
+Itch.io Playable Build Link:
+[Paste your Itch.io game page link here]
+
+Short note:
+This submission includes a playable prototype that demonstrates the core game mechanics of Crown Clash, including diagonal movement, forced captures, chain jumps, king promotion, and the bonus-move crown tile mechanic.

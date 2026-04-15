@@ -1,0 +1,23 @@
+Submission Checklist
+
+Prototype milestone deliverables:
+[ ] GitHub repository created
+[ ] Game files uploaded to GitHub
+[ ] Playable build uploaded to Itch.io
+[ ] GitHub link pasted into Brightspace submission
+[ ] Itch.io link pasted into Brightspace submission
+
+Final project deliverables from the screenshots:
+[ ] Playable game
+[ ] At least 20 minutes of unique gameplay or experience
+[ ] Itch.io game page
+[ ] Behind-the-scenes video
+[ ] Short written reflection
+[ ] Code and project files submitted
+
+Ready-made files included in this package:
+[ ] Project pitch
+[ ] Itch.io page text
+[ ] Written reflection draft
+[ ] Behind-the-scenes video script
+[ ] Playable HTML prototype

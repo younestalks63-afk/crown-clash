@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crown Clash</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>Crown Clash</h1>
+      <p class="tagline">A checkers-inspired strategy prototype with bonus-move crown tiles.</p>
+
+      <div class="card">
+        <h2>Core rules</h2>
+        <ul>
+          <li>Red moves first.</li>
+          <li>Click a piece, then click a highlighted square.</li>
+          <li>Jump over an enemy piece to capture it.</li>
+          <li>If a capture is available, you must take it.</li>
+          <li>Reach the last row to crown a king.</li>
+          <li>Win by taking all enemy pieces or leaving them with no legal moves.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Unique mechanic</h2>
+        <p>
+          The four gold crown tiles give the moving piece one immediate bonus move
+          when it lands there after a regular move. This adds more strategy than
+          standard checkers and makes positioning matter more.
+        </p>
+      </div>
+
+      <div class="card status-card">
+        <h2>Game status</h2>
+        <p id="turnText">Turn: Red</p>
+        <p id="messageText">Select a red piece to begin.</p>
+        <p id="scoreText">Red: 12 pieces | Blue: 12 pieces</p>
+      </div>
+
+      <div class="controls">
+        <button id="restartButton">Restart Game</button>
+      </div>
+
+      <div class="card notes">
+        <h2>Prototype focus</h2>
+        <p>
+          This proof of concept focuses on movement, capture rules, king promotion,
+          turn changes, bonus crown tiles, and win states.
+        </p>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <div class="board-header">
+        <span>Local 2-player prototype</span>
+        <span>8 x 8 board</span>
+      </div>
+      <div id="board" class="board" aria-label="Crown Clash board"></div>
+      <p class="board-note">Gold squares are crown tiles. Landing on one after a regular move gives a bonus move.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
